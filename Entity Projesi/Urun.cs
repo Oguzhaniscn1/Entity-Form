@@ -64,7 +64,7 @@ namespace Entity_Projesi
             ekle.Marka = textBox3.Text;
             ekle.Fiyat = Decimal.Parse(textBox4.Text);
             ekle.Stok = int.Parse(textBox5.Text);
-            ekle.KategoriId = comboBox1.SelectedIndex + 1;
+            ekle.KategoriId = int.Parse(comboBox1.SelectedValue.ToString());
             db.tbl_urun.Add(ekle);
             db.SaveChanges();
             MessageBox.Show("Ürün başarıyla eklenmiştir");
@@ -103,7 +103,7 @@ namespace Entity_Projesi
             guncelle.Marka = textBox3.Text;
             guncelle.Fiyat = Decimal.Parse(textBox4.Text);
             guncelle.Stok = int.Parse(textBox5.Text);
-            guncelle.KategoriId = comboBox1.SelectedIndex + 1;
+            guncelle.KategoriId = int.Parse(comboBox1.SelectedValue.ToString());
             db.SaveChanges();
             MessageBox.Show("Ürün başarıyla güncellenmiştir.");
             listele();

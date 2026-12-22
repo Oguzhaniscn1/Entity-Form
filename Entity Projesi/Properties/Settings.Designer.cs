@@ -26,7 +26,7 @@ namespace Entity_Projesi.Properties {
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
-        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=101-00;Initial Catalog=Satisyap;User ID=sa;Password=1234")]
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=101-00;Initial Catalog=Satisyap;Integrated Security=True")]
         public string SatisyapConnectionString {
             get {
                 return ((string)(this["SatisyapConnectionString"]));
